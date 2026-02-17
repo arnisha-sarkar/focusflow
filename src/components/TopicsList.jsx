@@ -23,9 +23,9 @@ const TopicsList = async () => {
       {topics.map((t) => (
         <div
           key={t._id}
-          className="p-4 border border-slate-300 my-3 flex justify-between gap-5 items-start"
+          className="p-4 border border-slate-300 my-3 flex justify-between gap-5 items-center mx-auto w-full"
         >
-          <div className="p-4 border border-slate-300 my-3 flex justify-between gap-5 items-start">
+          <div className="p-4 border border-slate-300 my-3 flex justify-between gap-5 items-center w-[50%] mx-auto">
             <h1 className="font-bold text-2xl">{t.title}</h1>
             <p>{t.description}</p>
             {/* <label for="categories">Category pochondo korun:</label>

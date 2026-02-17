@@ -24,9 +24,11 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <NavBar />
+        <div>
+          <NavBar />
+        </div>
 
-        <CrudNav />
+        {/* <CrudNav /> */}
         <div className="mt-8">{children}</div>
       </body>
     </html>
