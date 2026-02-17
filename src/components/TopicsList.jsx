@@ -4,7 +4,8 @@ import Link from "next/link";
 import { HiPencilAlt } from "react-icons/hi";
 const getTopics = async () => {
   try {
-    const res = await fetch("/api/topics", {
+    const baseUrl = process.env.NEXT_PUBLIC_API_URL || "";
+    const res = await fetch(`${baseUrl}/api/topics`, {
       cache: "no-store",
     });
     if (!res.ok) {

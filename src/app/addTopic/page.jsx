@@ -15,7 +15,8 @@ const AddTopics = () => {
       return;
     }
     try {
-      await fetch("/api/topics", {
+      const baseUrl = process.env.NEXT_PUBLIC_API_URL || "";
+      const res = await fetch(`${baseUrl}/api/topics`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

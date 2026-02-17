@@ -8,7 +8,8 @@ const RemoveBtn = ({ id }) => {
   const removeTopic = async () => {
     const confirmed = confirm("Are you sure");
     if (confirmed) {
-      const res = await fetch(`/api/topics?id=${id}`, {
+      const baseUrl = process.env.NEXT_PUBLIC_API_URL || "";
+      const res = await fetch(`${baseUrl}/api/topics?id=${id}`, {
         method: "DELETE",
       });
       if (res.ok) {

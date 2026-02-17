@@ -2,7 +2,8 @@ import EditTopicForm from "@/components/EditTopicForm";
 import React from "react";
 const getTopicById = async (id) => {
   try {
-    const res = await fetch(`http://localhost:3000/api/topics/${id}`, {
+    const baseUrl = process.env.NEXT_PUBLIC_API_URL || "";
+    const res = await fetch(`${baseUrl}/api/topics/${id}`, {
       cache: "no-store",
     });
     if (!res.ok) {

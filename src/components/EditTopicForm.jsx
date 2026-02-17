@@ -10,7 +10,8 @@ const EditTopicForm = ({ id, title, description, category }) => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      const res = await fetch(`/api/topics/${id}`, {
+      const baseUrl = process.env.NEXT_PUBLIC_API_URL || "";
+      const res = await fetch(`${baseUrl}/api/topics/${id}`, {
         method: "PUT",
         headers: {
           "Content-Type": "application/json",
