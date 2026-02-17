@@ -15,7 +15,7 @@ const AddTopics = () => {
       return;
     }
     try {
-      await fetch("http://localhost:3000/api/topics", {
+      await fetch("/api/topics", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
